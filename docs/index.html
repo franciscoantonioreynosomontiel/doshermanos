@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Dos Hermanos Mexican | Authentic Mexican Restaurant in Nazareth, PA</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Dos Hermanos Mexican serves authentic Mexican food in Nazareth, Pennsylvania. Open daily from 10:00 am to 10:00 pm.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dos Hermanos Mexican">
+  <meta property="og:description" content="Authentic Mexican flavors and warm hospitality in the heart of Nazareth, PA.">
+  <meta property="og:image" content="assets/images/hero.jpg">
+  <meta name="theme-color" content="#0B2E23">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__hours" data-i18n="topbar.hours">Open daily &middot; 10:00 am &ndash; 10:00 pm</p>
+      <a class="topbar__phone" href="tel:+16108022199">610-802-2199</a>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Dos Hermanos Mexican">
+        <img class="brand__logo" src="assets/images/logo.svg" alt="" onerror="this.remove()">
+        <span class="brand__text">
+          <span class="brand__name">Dos Hermanos</span>
+          <span class="brand__sub">Mexican</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main" data-i18n-attr="aria-label:nav.label">
+        <a class="nav__link" href="#story" data-i18n="nav.story">Our Story</a>
+        <a class="nav__link" href="#menu" data-i18n="nav.menu">Menu</a>
+        <a class="nav__link" href="#gallery" data-i18n="nav.gallery">Gallery</a>
+        <a class="nav__link" href="#visit" data-i18n="nav.visit">Visit</a>
+        <a class="nav__link nav__link--mobile" href="#order" data-i18n="nav.order">Order Online</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+          <button class="lang__btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button class="lang__btn" type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <a class="btn btn--primary btn--sm header__cta" href="#order" data-i18n="cta.order">Order Online</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu" data-i18n-attr="aria-label:nav.toggle">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="top">
+      <div class="hero__media">
+        <img class="hero__img" src="assets/images/hero.jpg" alt="" data-parallax onerror="this.remove()">
+      </div>
+      <div class="hero__veil"></div>
+
+      <div class="container hero__content">
+        <p class="hero__eyebrow" data-reveal data-i18n="hero.eyebrow">Nazareth, Pennsylvania</p>
+        <h1 class="hero__title">
+          <span class="hero__title-main" data-reveal data-i18n="hero.title">Dos Hermanos</span>
+          <span class="hero__title-alt" data-reveal data-i18n="hero.subtitle">Mexican</span>
+        </h1>
+        <p class="hero__lead" data-reveal data-i18n="hero.lead">Authentic Mexican flavors and warm hospitality in the heart of Nazareth.</p>
+        <div class="hero__actions" data-reveal>
+          <a class="btn btn--primary" href="#order" data-i18n="hero.ctaOrder">Order Online</a>
+          <a class="btn btn--ghost" href="#menu" data-i18n="hero.ctaMenu">View Menu</a>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#story" aria-label="Scroll down" data-i18n-attr="aria-label:hero.scroll"><span></span></a>
+    </section>
+
+    <section class="quickinfo" aria-label="Restaurant information">
+      <div class="container quickinfo__grid">
+        <div class="quickinfo__item">
+          <span class="quickinfo__label" data-i18n="info.address.label">Address</span>
+          <a class="quickinfo__value" href="https://www.google.com/maps/search/?api=1&amp;query=6+S+Broad+St+Nazareth+PA+18064" target="_blank" rel="noopener">6 S Broad St, Nazareth, PA 18064</a>
+        </div>
+        <div class="quickinfo__item">
+          <span class="quickinfo__label" data-i18n="info.hours.label">Hours</span>
+          <span class="quickinfo__value" data-i18n="info.hours.value">10:00 am &ndash; 10:00 pm, daily</span>
+        </div>
+        <div class="quickinfo__item">
+          <span class="quickinfo__label" data-i18n="info.phone.label">Phone</span>
+          <a class="quickinfo__value" href="tel:+16108022199">610-802-2199</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="container story__grid">
+        <div class="story__media">
+          <figure class="story__shot story__shot--main" data-reveal>
+            <img src="assets/images/story-1.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </figure>
+          <figure class="story__shot story__shot--small" data-reveal>
+            <img src="assets/images/story-2.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </figure>
+        </div>
+
+        <div class="story__body">
+          <p class="eyebrow" data-reveal data-i18n="story.eyebrow">Our Story</p>
+          <h2 class="title" data-reveal data-i18n="story.title">A taste of Mexico in the heart of Nazareth</h2>
+          <p class="story__text" data-reveal data-i18n="story.body">Welcome to Dos Hermanos Mexican, where authentic Mexican flavors and warm hospitality come together in the heart of Nazareth. We take pride in preparing every dish with fresh ingredients, traditional recipes, and bold seasonings that celebrate the rich heritage of Mexican cuisine. Whether you&rsquo;re joining us for flavorful tacos, hearty burritos, sizzling fajitas, or refreshing house specialties, our goal is to make every meal memorable. At Dos Hermanos Mexican, we&rsquo;re dedicated to serving delicious food in a welcoming atmosphere where family and friends can gather and enjoy great dining together.</p>
+          <a class="link-underline" href="#menu" data-reveal data-i18n="story.cta">Explore the menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow" data-reveal data-i18n="menu.eyebrow">Tacos &middot; Burritos &middot; Fajitas</p>
+          <h2 class="title" data-reveal data-i18n="menu.title">Our Menu</h2>
+        </div>
+
+        <div class="menu__tabs" role="tablist" aria-label="Menu categories" data-i18n-attr="aria-label:menu.tabsLabel">
+          <button class="menu__tab is-active" type="button" role="tab" id="tab-tacos" aria-selected="true" aria-controls="panel-tacos" data-tab="tacos" data-i18n="menu.tab.tacos">Tacos</button>
+          <button class="menu__tab" type="button" role="tab" id="tab-burritos" aria-selected="false" aria-controls="panel-burritos" tabindex="-1" data-tab="burritos" data-i18n="menu.tab.burritos">Burritos</button>
+          <button class="menu__tab" type="button" role="tab" id="tab-fajitas" aria-selected="false" aria-controls="panel-fajitas" tabindex="-1" data-tab="fajitas" data-i18n="menu.tab.fajitas">Fajitas</button>
+          <button class="menu__tab" type="button" role="tab" id="tab-specialties" aria-selected="false" aria-controls="panel-specialties" tabindex="-1" data-tab="specialties" data-i18n="menu.tab.specialties">House Specialties</button>
+        </div>
+
+        <!-- Duplicate or remove .dish items to match your real menu. -->
+        <div class="menu__panels">
+          <div class="menu__panel is-active" id="panel-tacos" role="tabpanel" aria-labelledby="tab-tacos" tabindex="0">
+            <ul class="dishes">
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu__panel" id="panel-burritos" role="tabpanel" aria-labelledby="tab-burritos" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu__panel" id="panel-fajitas" role="tabpanel" aria-labelledby="tab-fajitas" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu__panel" id="panel-specialties" role="tabpanel" aria-labelledby="tab-specialties" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+              <li class="dish">
+                <div class="dish__head">
+                  <h3 class="dish__name" data-i18n="menu.item.name">Dish name</h3>
+                  <span class="dish__line" aria-hidden="true"></span>
+                  <span class="dish__price"><span aria-hidden="true">$</span><span data-i18n="menu.item.price">00.00</span></span>
+                </div>
+                <p class="dish__desc" data-i18n="menu.item.desc">Add the ingredients and preparation details for this dish.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <div class="container order__inner">
+        <p class="eyebrow eyebrow--light" data-reveal data-i18n="order.eyebrow">Pickup &amp; Delivery</p>
+        <h2 class="order__title" data-reveal data-i18n="order.title">Order Online</h2>
+        <p class="order__text" data-reveal data-i18n="order.text">Order online for pickup or delivery. Open daily from 10:00 am to 10:00 pm.</p>
+        <!-- Replace the href of both buttons with your ordering platform links. -->
+        <div class="order__actions" data-reveal>
+          <a class="btn btn--primary" href="#" data-i18n="order.pickup">Order Pickup</a>
+          <a class="btn btn--ghost" href="#" data-i18n="order.delivery">Order Delivery</a>
+        </div>
+        <p class="order__call" data-reveal>
+          <span data-i18n="order.call">Prefer to call?</span>
+          <a href="tel:+16108022199">610-802-2199</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow" data-reveal data-i18n="gallery.eyebrow">Gallery</p>
+          <h2 class="title" data-reveal data-i18n="gallery.title">Inside Dos Hermanos</h2>
+        </div>
+
+        <div class="gallery__grid" data-reveal-group>
+          <button class="tile tile--1" type="button" data-lightbox data-reveal aria-label="View photo" data-i18n-attr="aria-label:gallery.photo">
+            <img src="assets/images/gallery-1.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </button>
+          <button class="tile tile--2" type="button" data-lightbox data-reveal aria-label="View photo" data-i18n-attr="aria-label:gallery.photo">
+            <img src="assets/images/gallery-2.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </button>
+          <button class="tile tile--3" type="button" data-lightbox data-reveal aria-label="View photo" data-i18n-attr="aria-label:gallery.photo">
+            <img src="assets/images/gallery-3.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </button>
+          <button class="tile tile--4" type="button" data-lightbox data-reveal aria-label="View photo" data-i18n-attr="aria-label:gallery.photo">
+            <img src="assets/images/gallery-4.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </button>
+          <button class="tile tile--5" type="button" data-lightbox data-reveal aria-label="View photo" data-i18n-attr="aria-label:gallery.photo">
+            <img src="assets/images/gallery-5.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </button>
+          <button class="tile tile--6" type="button" data-lightbox data-reveal aria-label="View photo" data-i18n-attr="aria-label:gallery.photo">
+            <img src="assets/images/gallery-6.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </button>
+          <button class="tile tile--7" type="button" data-lightbox data-reveal aria-label="View photo" data-i18n-attr="aria-label:gallery.photo">
+            <img src="assets/images/gallery-7.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </button>
+          <button class="tile tile--8" type="button" data-lightbox data-reveal aria-label="View photo" data-i18n-attr="aria-label:gallery.photo">
+            <img src="assets/images/gallery-8.jpg" alt="" loading="lazy" onerror="this.remove()">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit">
+      <div class="container visit__grid">
+        <div class="visit__info">
+          <p class="eyebrow" data-reveal data-i18n="visit.eyebrow">Visit Us</p>
+          <h2 class="title" data-reveal data-i18n="visit.title">Find us in Nazareth</h2>
+
+          <div class="visit__blocks">
+            <div class="info-block" data-reveal>
+              <h3 class="info-block__label" data-i18n="visit.address.label">Address</h3>
+              <address class="info-block__text">6 S Broad St<br>Nazareth, PA 18064<br>United States</address>
+              <a class="link-underline" href="https://www.google.com/maps/search/?api=1&amp;query=6+S+Broad+St+Nazareth+PA+18064" target="_blank" rel="noopener" data-i18n="visit.directions">Get directions</a>
+            </div>
+
+            <div class="info-block" data-reveal>
+              <h3 class="info-block__label" data-i18n="visit.hours.label">Hours</h3>
+              <ul class="hours">
+                <li><span data-i18n="day.mon">Monday</span><span class="hours__dots" aria-hidden="true"></span><span data-i18n="visit.time">10:00 am &ndash; 10:00 pm</span></li>
+                <li><span data-i18n="day.tue">Tuesday</span><span class="hours__dots" aria-hidden="true"></span><span data-i18n="visit.time">10:00 am &ndash; 10:00 pm</span></li>
+                <li><span data-i18n="day.wed">Wednesday</span><span class="hours__dots" aria-hidden="true"></span><span data-i18n="visit.time">10:00 am &ndash; 10:00 pm</span></li>
+                <li><span data-i18n="day.thu">Thursday</span><span class="hours__dots" aria-hidden="true"></span><span data-i18n="visit.time">10:00 am &ndash; 10:00 pm</span></li>
+                <li><span data-i18n="day.fri">Friday</span><span class="hours__dots" aria-hidden="true"></span><span data-i18n="visit.time">10:00 am &ndash; 10:00 pm</span></li>
+                <li><span data-i18n="day.sat">Saturday</span><span class="hours__dots" aria-hidden="true"></span><span data-i18n="visit.time">10:00 am &ndash; 10:00 pm</span></li>
+                <li><span data-i18n="day.sun">Sunday</span><span class="hours__dots" aria-hidden="true"></span><span data-i18n="visit.time">10:00 am &ndash; 10:00 pm</span></li>
+              </ul>
+            </div>
+
+            <div class="info-block" data-reveal>
+              <h3 class="info-block__label" data-i18n="visit.phone.label">Phone</h3>
+              <a class="info-block__phone" href="tel:+16108022199">610-802-2199</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="visit__map" data-reveal>
+          <iframe title="Map to Dos Hermanos Mexican" src="https://www.google.com/maps?q=6+S+Broad+St,+Nazareth,+PA+18064&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#top">
+          <img class="brand__logo" src="assets/images/logo.svg" alt="" onerror="this.remove()">
+          <span class="brand__text">
+            <span class="brand__name">Dos Hermanos</span>
+            <span class="brand__sub">Mexican</span>
+          </span>
+        </a>
+        <p class="footer__tag" data-i18n="footer.tagline">Authentic Mexican flavors and warm hospitality in the heart of Nazareth.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Footer" data-i18n-attr="aria-label:footer.navLabel">
+        <h3 class="footer__title" data-i18n="footer.explore">Explore</h3>
+        <ul class="footer__links">
+          <li><a href="#story" data-i18n="nav.story">Our Story</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">Menu</a></li>
+          <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="#order" data-i18n="nav.order">Order Online</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3 class="footer__title" data-i18n="footer.visit">Visit</h3>
+        <address class="footer__address">6 S Broad St<br>Nazareth, PA 18064<br>United States</address>
+        <a class="footer__phone" href="tel:+16108022199">610-802-2199</a>
+        <p class="footer__hours" data-i18n="info.hours.value">10:00 am &ndash; 10:00 pm, daily</p>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title" data-i18n="footer.follow">Follow</h3>
+        <ul class="footer__links">
+          <li><a href="#" data-i18n="footer.facebook">Facebook</a></li>
+          <li><a href="#" data-i18n="footer.instagram">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year">2026</span> Dos Hermanos Mexican.</p>
+      <p data-i18n="footer.rights">All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" data-i18n-attr="aria-label:lb.label" hidden>
+    <button class="lightbox__close" type="button" data-lb-close aria-label="Close" data-i18n-attr="aria-label:lb.close">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-lb-prev aria-label="Previous photo" data-i18n-attr="aria-label:lb.prev">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 4L7 12l8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+    <img class="lightbox__img" alt="">
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-lb-next aria-label="Next photo" data-i18n-attr="aria-label:lb.next">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
