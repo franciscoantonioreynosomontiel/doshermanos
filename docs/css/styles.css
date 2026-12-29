@@ -126,6 +126,8 @@ section[id] { scroll-margin-top: 86px; }
 
 .eyebrow--light { color: var(--red-400); }
 
+.eyebrow--plain::before { display: none; }
+
 .title {
   font-size: clamp(1.95rem, 3.9vw, 3.35rem);
   line-height: 1.06;
