@@ -28,20 +28,31 @@ Notas:
 - Si usas menos de 8 fotos, borra los `<button class="tile ...">` que sobren en la sección `#gallery`.
 - Mientras falte una imagen, su espacio se ve como un marco con textura (la portada, como fondo verde); no aparece ningún icono roto.
 
-## 2. Menú
+## 2. Menú (oculto por ahora)
 
-En `index.html`, dentro de la sección `id="menu"`:
+La sección `id="menu"` está comentada en `index.html`, junto con los enlaces a ella (navegación, pie de página y "Explore the menu"). Para mostrarla de nuevo, borra los comentarios `<!--` y `-->` que rodean esos bloques.
+
+Cuando la actives, en `index.html`, dentro de la sección `id="menu"`:
 
 - Cada platillo es un bloque `<li class="dish">` con nombre, descripción y precio. Duplica o borra bloques según tu carta.
 - Las categorías están en los botones `menu__tab` y en los paneles `panel-tacos`, `panel-burritos`, `panel-fajitas`, `panel-specialties`.
 
 ## 3. Botones de orden en línea
 
-En la sección `id="order"`, cambia el `href="#"` de los botones **Order Pickup** y **Order Delivery** por el enlace de tu plataforma de pedidos.
+Todos los botones de pedido (header, portada, **Order Pickup** y **Order Delivery**) apuntan a:
+
+`https://doshermanosmexicancuisine.onlineordering.io`
+
+Si cambia la plataforma, busca esa URL en `index.html` y reemplázala.
 
 ## 4. Redes sociales
 
-En el pie de página, cambia el `href="#"` de **Facebook** e **Instagram** por tus perfiles.
+El pie de página enlaza ya a:
+
+- Facebook: `https://www.facebook.com/p/Dos-Hermanos-Mexican-Restaurant-61590679633838/`
+- Instagram: `https://www.instagram.com/doshermanosmexicancuisine/`
+
+**TikTok** está preparado pero comentado en `index.html` (el enlace que enviaste era el de Instagram). Cuando tengas la URL de TikTok, descomenta ese `<li>` y pon tu perfil.
 
 ## 5. Textos en inglés y español
 
