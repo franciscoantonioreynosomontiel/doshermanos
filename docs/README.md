@@ -47,7 +47,12 @@ Si cambia la plataforma, busca esa URL en `index.html` y reemplázala.
 
 ## 4. Redes sociales
 
-En el pie de página, cambia el `href="#"` de **Facebook** e **Instagram** por tus perfiles.
+El pie de página enlaza ya a:
+
+- Facebook: `https://www.facebook.com/p/Dos-Hermanos-Mexican-Restaurant-61590679633838/`
+- Instagram: `https://www.instagram.com/doshermanosmexicancuisine/`
+
+**TikTok** está preparado pero comentado en `index.html` (el enlace que enviaste era el de Instagram). Cuando tengas la URL de TikTok, descomenta ese `<li>` y pon tu perfil.
 
 ## 5. Textos en inglés y español
 
