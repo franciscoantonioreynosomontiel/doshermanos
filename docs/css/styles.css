@@ -1122,8 +1122,6 @@ a.quickinfo__value:hover { color: var(--red-400); }
 .social--ig:hover,
 .social--ig:focus-visible { color: #E1306C; }
 
-.social--tt:hover,
-.social--tt:focus-visible { color: #111; }
 
 .footer__bottom {
   display: flex;

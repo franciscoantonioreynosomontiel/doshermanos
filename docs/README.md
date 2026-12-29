@@ -53,7 +53,7 @@ El pie de página tiene botones circulares con el icono en verde; al pasar el mo
 - Facebook: `https://www.facebook.com/p/Dos-Hermanos-Mexican-Restaurant-61590679633838/`
 - Instagram: `https://www.instagram.com/doshermanosmexicancuisine/`
 
-**TikTok** está preparado pero comentado en `index.html` (el enlace que enviaste era el de Instagram). Cuando tengas la URL de TikTok, pega tu perfil en el `href` y borra los marcadores del comentario que rodea ese `<li>`.
+Para cambiar un enlace, edita el `href` del botón correspondiente en el pie de página.
 
 ## 5. Textos en inglés y español
 
