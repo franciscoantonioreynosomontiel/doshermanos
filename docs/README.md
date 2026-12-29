@@ -16,7 +16,7 @@ Guarda los archivos en `docs/assets/images/` con estos nombres exactos:
 
 | Archivo | Uso | Medida recomendada |
 | --- | --- | --- |
-| `logo.svg` | Logo del encabezado y del pie de página | Alto 120 px, fondo transparente |
+| `DosHermanosMexCuisineLOGO.png` | Logo del encabezado y del pie de página | Alto 120 px, fondo transparente |
 | `hero.jpg` | Foto grande de portada | 2000 × 1200 px |
 | `story-1.jpg` | Foto vertical de "Our Story" | 1000 × 1250 px |
 | `story-2.jpg` | Foto cuadrada de "Our Story" | 900 × 900 px |
@@ -24,13 +24,14 @@ Guarda los archivos en `docs/assets/images/` con estos nombres exactos:
 
 Notas:
 
-- Si tu logo es `.png`, cambia `assets/images/logo.svg` por `assets/images/logo.png` en los dos lugares de `index.html` (encabezado y pie de página).
+- El logo se usa en dos lugares de `index.html` (encabezado y pie de página); si cambias el nombre del archivo, actualiza ambos `src`.
+- Si el logo no aparece, revisa que el nombre sea exacto: `DosHermanosMexCuisineLOGO.png` (respeta mayúsculas).
 - Si usas menos de 8 fotos, borra los `<button class="tile ...">` que sobren en la sección `#gallery`.
 - Mientras falte una imagen, su espacio se ve como un marco con textura (la portada, como fondo verde); no aparece ningún icono roto.
 
 ## 2. Menú (oculto por ahora)
 
-La sección `id="menu"` está comentada en `index.html`, junto con los enlaces a ella (navegación, pie de página y "Explore the menu"). Para mostrarla de nuevo, borra los comentarios `<!--` y `-->` que rodean esos bloques.
+La sección `id="menu"` está comentada en `index.html`, junto con los dos enlaces a ella (el ítem "Menu" del header y el enlace "Explore the menu" de Our Story). Para mostrarla de nuevo, borra los comentarios `<!--` y `-->` que rodean esos bloques.
 
 Cuando la actives, en `index.html`, dentro de la sección `id="menu"`:
 
@@ -47,12 +48,12 @@ Si cambia la plataforma, busca esa URL en `index.html` y reemplázala.
 
 ## 4. Redes sociales
 
-El pie de página enlaza ya a:
+El pie de página tiene botones circulares con el icono en verde; al pasar el mouse cada uno toma el color de su red.
 
 - Facebook: `https://www.facebook.com/p/Dos-Hermanos-Mexican-Restaurant-61590679633838/`
 - Instagram: `https://www.instagram.com/doshermanosmexicancuisine/`
 
-**TikTok** está preparado pero comentado en `index.html` (el enlace que enviaste era el de Instagram). Cuando tengas la URL de TikTok, descomenta ese `<li>` y pon tu perfil.
+**TikTok** está preparado pero comentado en `index.html` (el enlace que enviaste era el de Instagram). Cuando tengas la URL de TikTok, pega tu perfil en el `href` y borra los marcadores del comentario que rodea ese `<li>`.
 
 ## 5. Textos en inglés y español
 
