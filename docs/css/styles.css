@@ -287,7 +287,8 @@ section[id] { scroll-margin-top: 86px; }
   transition: height .4s var(--ease);
 }
 
-.header.is-scrolled .brand__logo { height: 38px; }
+.header.is-scrolled .brand__logo { height: 40px; }
+
 
 .brand__text {
   display: flex;
@@ -1035,8 +1036,8 @@ a.quickinfo__value:hover { color: var(--red-400); }
 }
 
 .brand--footer { color: var(--cream); }
-.brand--footer .brand__logo { height: 54px; }
 .brand--footer .brand__sub { color: var(--red-400); }
+.brand--footer .brand__name { font-size: 1.35rem; }
 
 .footer__tag {
   max-width: 34ch;
@@ -1264,8 +1265,8 @@ a.quickinfo__value:hover { color: var(--red-400); }
   .topbar__hours { font-size: .58rem; letter-spacing: .12em; }
   .topbar__phone { font-size: .62rem; }
 
-  .brand__logo { height: 40px; }
-  .header.is-scrolled .brand__logo { height: 34px; }
+  .brand__logo { height: 42px; }
+  .header.is-scrolled .brand__logo { height: 36px; }
   .brand__name { font-size: 1.05rem; }
   .brand__sub { font-size: .5rem; }
 
