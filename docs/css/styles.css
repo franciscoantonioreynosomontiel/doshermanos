@@ -4,11 +4,11 @@
 
 /* ---------- Tokens ---------- */
 :root {
-  --green-950: #062019;
-  --green-900: #0B2E23;
-  --green-800: #0E3B2E;
-  --green-700: #15523E;
-  --green-500: #1E7A57;
+  --green-950: #092E23;
+  --green-900: #10402F;
+  --green-800: #175240;
+  --green-700: #20664C;
+  --green-500: #309A6D;
 
   --red-700: #9E241D;
   --red-600: #B32A22;
@@ -27,7 +27,7 @@
 
   --container: 1220px;
   --gutter: clamp(20px, 4.5vw, 52px);
-  --header-h: 88px;
+  --header-h: 118px;
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -91,7 +91,7 @@ button { font-family: inherit; }
   outline-offset: 3px;
 }
 
-section[id] { scroll-margin-top: 86px; }
+section[id] { scroll-margin-top: 118px; }
 
 .container {
   width: 100%;
@@ -270,7 +270,7 @@ section[id] { scroll-margin-top: 86px; }
   transition: height .4s var(--ease);
 }
 
-.header.is-scrolled .header__inner { height: 68px; }
+.header.is-scrolled .header__inner { height: 76px; }
 
 .brand {
   display: inline-flex;
@@ -282,12 +282,14 @@ section[id] { scroll-margin-top: 86px; }
 }
 
 .brand__logo {
-  height: 48px;
-  width: auto;
-  transition: height .4s var(--ease);
+  display: block;
+  height: 100px;
+  width: 100px;
+  object-fit: contain;
+  transition: height .4s var(--ease), width .4s var(--ease);
 }
 
-.header.is-scrolled .brand__logo { height: 40px; }
+.header.is-scrolled .brand__logo { height: 56px; width: 56px; }
 
 
 .brand__text {
@@ -1154,7 +1156,12 @@ a.quickinfo__value:hover { color: var(--red-400); }
 }
 
 @media (max-width: 960px) {
-  :root { --header-h: 76px; }
+  :root { --header-h: 92px; }
+
+  section[id] { scroll-margin-top: 92px; }
+
+  .brand__logo { height: 76px; width: 76px; }
+  .header.is-scrolled .brand__logo { height: 52px; width: 52px; }
 
   /* backdrop-filter would turn the header into the containing block
      of the fixed navigation, so the mobile menu keeps a solid header. */
@@ -1164,7 +1171,7 @@ a.quickinfo__value:hover { color: var(--red-400); }
     -webkit-backdrop-filter: none;
   }
 
-  .header.is-scrolled .header__inner { height: 64px; }
+  .header.is-scrolled .header__inner { height: 66px; }
 
   .brand,
   .header__actions {
@@ -1263,8 +1270,8 @@ a.quickinfo__value:hover { color: var(--red-400); }
   .topbar__hours { font-size: .58rem; letter-spacing: .12em; }
   .topbar__phone { font-size: .62rem; }
 
-  .brand__logo { height: 42px; }
-  .header.is-scrolled .brand__logo { height: 36px; }
+  .brand__logo { height: 64px; width: 64px; }
+  .header.is-scrolled .brand__logo { height: 48px; width: 48px; }
   .brand__name { font-size: 1.05rem; }
   .brand__sub { font-size: .5rem; }
 
