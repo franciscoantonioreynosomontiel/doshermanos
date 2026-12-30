@@ -27,7 +27,7 @@
 
   --container: 1220px;
   --gutter: clamp(20px, 4.5vw, 52px);
-  --header-h: 118px;
+  --header-h: 192px;
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -91,7 +91,7 @@ button { font-family: inherit; }
   outline-offset: 3px;
 }
 
-section[id] { scroll-margin-top: 118px; }
+section[id] { scroll-margin-top: 192px; }
 
 .container {
   width: 100%;
@@ -270,7 +270,7 @@ section[id] { scroll-margin-top: 118px; }
   transition: height .4s var(--ease);
 }
 
-.header.is-scrolled .header__inner { height: 76px; }
+.header.is-scrolled .header__inner { height: 92px; }
 
 .brand {
   display: inline-flex;
@@ -283,13 +283,13 @@ section[id] { scroll-margin-top: 118px; }
 
 .brand__logo {
   display: block;
-  height: 100px;
-  width: 100px;
+  height: 176px;
+  width: 176px;
   object-fit: contain;
   transition: height .4s var(--ease), width .4s var(--ease);
 }
 
-.header.is-scrolled .brand__logo { height: 56px; width: 56px; }
+.header.is-scrolled .brand__logo { height: 64px; width: 64px; }
 
 
 .brand__text {
@@ -1156,12 +1156,12 @@ a.quickinfo__value:hover { color: var(--red-400); }
 }
 
 @media (max-width: 960px) {
-  :root { --header-h: 92px; }
+  :root { --header-h: 132px; }
 
-  section[id] { scroll-margin-top: 92px; }
+  section[id] { scroll-margin-top: 132px; }
 
-  .brand__logo { height: 76px; width: 76px; }
-  .header.is-scrolled .brand__logo { height: 52px; width: 52px; }
+  .brand__logo { height: 118px; width: 118px; }
+  .header.is-scrolled .brand__logo { height: 60px; width: 60px; }
 
   /* backdrop-filter would turn the header into the containing block
      of the fixed navigation, so the mobile menu keeps a solid header. */
@@ -1171,7 +1171,7 @@ a.quickinfo__value:hover { color: var(--red-400); }
     -webkit-backdrop-filter: none;
   }
 
-  .header.is-scrolled .header__inner { height: 66px; }
+  .header.is-scrolled .header__inner { height: 78px; }
 
   .brand,
   .header__actions {
@@ -1270,8 +1270,8 @@ a.quickinfo__value:hover { color: var(--red-400); }
   .topbar__hours { font-size: .58rem; letter-spacing: .12em; }
   .topbar__phone { font-size: .62rem; }
 
-  .brand__logo { height: 64px; width: 64px; }
-  .header.is-scrolled .brand__logo { height: 48px; width: 48px; }
+  .brand__logo { height: 96px; width: 96px; }
+  .header.is-scrolled .brand__logo { height: 56px; width: 56px; }
   .brand__name { font-size: 1.05rem; }
   .brand__sub { font-size: .5rem; }
 
